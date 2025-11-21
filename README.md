@@ -8,14 +8,14 @@ Acciones por hacer:
 - Usuarios de prueba en la base de datos para que estos sean validados en la aplicación y las futuras pruebas que se le realizaran a la misma
 
 ## Base de datos
-Ya no es necesario crear la Base de Datos ya viene cargada dentro del proyecto y se llama ** usuarios_django.sql**
+Ya no es necesario crear la Base de Datos ya viene cargada dentro del proyecto y se llama **usuarios_django.sql**
 
 ## Instalación
 Para la instalación debemos tener los siguientes paquetes ya instalados y seguir estos requerimientos:
 
 - Descargar este repositorio a su equipo en forma local
 - Python en la version 3.13 ya instalada en sus equipos
-- PIP que de cajon ya viene instalado con el núcleo de Python
+- PIP que instalado con el núcleo de Python
 
 - Crear un etorno virtual para instalación de los paquetes necesarios
 - Instalar Django en la version **4.2.7**
